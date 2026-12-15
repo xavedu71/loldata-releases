@@ -6,7 +6,7 @@ Application compagnon gratuite pour **League of Legends** sur Windows : stats, b
 
 1. Ouvre la [dernière version](https://github.com/xavedu71/loldata-releases/releases/latest).
 2. Télécharge le fichier `.exe` dans « Assets » et lance-le.
-3. Connecte-toi avec Discord : LoLData trouve tout seul ton client LoL, quel que soit le disque d'installation.
+3. Connecte-toi avec Discord, Google, Twitch, Apple ou ton email : LoLData trouve tout seul ton client LoL, quel que soit le disque d'installation.
 
 Ensuite, LoLData **se met à jour tout seul**. Après chaque mise à jour, une fenêtre « Nouveautés » résume ce qui a changé, et chaque [release](https://github.com/xavedu71/loldata-releases/releases) liste le détail des modifications.
 
@@ -38,7 +38,7 @@ Ensuite, LoLData **se met à jour tout seul**. Après chaque mise à jour, une f
 
 ## Vie privée
 
-Ta clé et tes identifiants Riot ne passent jamais par l'app : les données viennent de l'API officielle de Riot Games, via le serveur LoLData. Seul ton compte Discord sert à te connecter.
+Ta clé et tes identifiants Riot ne passent jamais par l'app : les données viennent de l'API officielle de Riot Games, via le serveur LoLData. Ton compte (Discord, Google, Twitch, Apple ou email) sert seulement à te connecter.
 
 ## Mentions
 
